@@ -44,3 +44,9 @@ mergeの場合、一旦マスターに戻り<br>
 `$ git merge ブランチ名`<br>
 rebaseの場合、一旦マスターに戻り<br>
 `$ git rebase ブランチ名`
+
+
+***
+他にもありますが、ここでは説明を省きます。
+このサイトがわかりやすいのでお勧めです。
+* [サルでもわかるGit入門](http://www.backlog.jp/git-guide/)
