@@ -3,8 +3,10 @@
 ## 1. ソースの clone& push
 
 * Download<br>
-`$ git clone URL`
-<br><br>
+`$ git clone URL`<br>
+更新は<br>
+`$ git pull`<br>
+<br>
 * Upload<br>
 まずは、Uploadするためにファイルの選択<br>
 `$ git add ファイル名`<br>
@@ -14,7 +16,14 @@
 `$ git commit -m "コミット名"`<br>
 最後にpush<br>
 `$ git push origin ブランチ名`<br>
-注意： 絶対に`$ git push`だけで実行しないでください、どこのブランチにpushしたかわからなくなります。
+注意： 絶対に`$ git push`だけで実行しないでください、どこのブランチにpushしたかわからなくなります。<br>
+<br>
+* 消去<br>
+`$ git rm ファイル名`<br>
+デレクトリの場合は<br>
+`$ git rm -rf デレクトリ`<br>
+もしも、`$ rm`だけで消した場合は、`$ git add`の時エラーが起きるので、このコマンドを打つ<br>
+`$ git add -A`<br>
 
 ## 2. ブランチ
 マスターとは別にブランチを作る理由は、下手にいじってマスターをいじるよりは、ブランチを作って別にやることでその危険性を排除している。
