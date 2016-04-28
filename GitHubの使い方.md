@@ -1,1 +1,37 @@
-# GitHubの使い方
+#  GitHubの使い方
+
+## 1. ソースの clone& push
+
+* Download<br>
+`$ git clone URL`
+<br><br>
+* Upload<br>
+まずは、Uploadするためにファイルの選択<br>
+`$ git add ファイル名`<br>
+複数の場合は<br>
+`$ git add .`<br>
+次にコミットを入力<br>
+`$ git commit -m "コミット名"`<br>
+最後にpush<br>
+`$ git push origin ブランチ名`<br>
+注意： 絶対に`$ git push`だけで実行しないでください、どこのブランチにpushしたかわからなくなります。
+
+## 2. ブランチ
+マスターとは別にブランチを作る理由は、下手にいじってマスターをいじるよりは、ブランチを作って別にやることでその危険性を排除している。
+
+* 作成<br>
+`$ git branch ブランチ名`
+* リスト表示<br>
+`$ git branch`
+* ブランチ移動<br>
+`$ git checkout ブランチ名`
+* 今いるブランチをリセット（今のコミットに戻す）したい場合<br>。
+`$ git checkout .`
+* 消去<br>
+`$ git branch -d ブランチ名`
+* 統合<br>
+統合には２種類あり、それぞれでマスターとの結合方法が違う、説明は[このサイト](http://www.backlog.jp/git-guide/stepup/stepup1_4.html)を参照するとわかりやすい。<br>
+mergeの場合、一旦マスターに戻り<br>
+`$ git merge ブランチ名`<br>
+rebaseの場合、一旦マスターに戻り<br>
+`$ git rebase ブランチ名`
