@@ -80,7 +80,7 @@ Hidden=false
 
 ## 4. 固定IPアドレスの設定（有線）
 jessieから設定方法が変更になった<br>
-`$ sudo vim /etc/dhcpcd.conf`
+`$ sudo vim /etc/dhcpcd.conf`<br>
 以下を末尾に追加
 ```
 interface eth0
