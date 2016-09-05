@@ -88,3 +88,9 @@ static ip_address=192.168.0.81/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
+
+
+
+***
+この内容は以下のissuesでやりました
+[Raspberry Pi の環境構築](https://github.com/tAkayan660/Dog_Robot/issues/13)
