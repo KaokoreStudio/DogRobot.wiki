@@ -92,5 +92,5 @@ static domain_name_servers=192.168.0.1
 
 
 ***
-この内容は以下のissuesでやりました
+この内容は以下のissuesでやりました<br>
 [Raspberry Pi の環境構築](https://github.com/tAkayan660/Dog_Robot/issues/13)
