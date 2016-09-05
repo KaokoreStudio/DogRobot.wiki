@@ -35,7 +35,7 @@ $ sudo rpi-update
 
 ### パッケージをインストール
 `$ sudo apt-get install (下のパッケージ)`
-<pre><code>vim python-psutil apt-file vino dconf-editor ibus-anthy fonts-takao vino dconf-editor ibus-anthy fonts-takao</pre></code>
+<pre><code>vim python-psutil apt-file vino dconf-editor ibus-anthy fonts-takao vino dconf-editor ibus-anthy fonts-takao i2c-tools gtkmm-3.0 libgtkmm-3.0-dev libi2c-dev</pre></code>
 
 apt-file のアップデート<br>
 `$ apt-file update`
