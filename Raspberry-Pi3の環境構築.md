@@ -77,6 +77,16 @@ Hidden=false
 
 現在は、1024×768で使用中
 
+### WiringPiのインストール
+GPIOを制御するには必要<br>
+```
+$ git clone git://git.drogon.net/wiringPi
+$ cd wiringPi
+$ ./build
+```
+以下を打ってエラーが出ずにバージョンが出てきたら成功<br>
+`$ gpio -v`
+
 
 ## 4. 固定IPアドレスの設定（有線）
 jessieから設定方法が変更になった<br>
