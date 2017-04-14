@@ -6,7 +6,7 @@
 `$ git clone URL`<br>
 更新は<br>
 `$ git pull`<br>
-<br>
+
 * Upload<br>
 まずは、Uploadするためにファイルの選択<br>
 `$ git add ファイル名`<br>
@@ -17,7 +17,7 @@
 最後にpush<br>
 `$ git push origin ブランチ名`<br>
 注意： 絶対に`$ git push`だけで実行しないでください、どこのブランチにpushしたかわからなくなります。<br>
-<br>
+
 * 消去<br>
 `$ git rm ファイル名`<br>
 デレクトリの場合は<br>
