@@ -10,7 +10,7 @@
 * Upload<br>
 まずは、Uploadするためにファイルの選択<br>
 `$ git add ファイル名`<br>
-複数の場合は<br>
+全体の場合は<br>
 `$ git add .`<br>
 次にコミットを入力<br>
 `$ git commit -m "コミット名"`<br>
